@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/pref_sp_indaiatuba_valor_venal-mcp",
+  "title": "Prefeitura SP Indaiatuba: Certidão de Valor Venal",
+  "description": "Prefeitura SP Indaiatuba: Certificate de Valor Venal, official-source lookup. Platform-hosted, pay p",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/pref_sp_indaiatuba_valor_venal-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_pref_sp_indaiatuba_valor_venal"
+    }
+  ]
+}
